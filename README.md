@@ -1,4 +1,4 @@
-# College – Application Form
+# Application Form
 
 ## Project Description
 
